@@ -1,1 +1,1 @@
-# videoguru-ai
+# videoguru-a
